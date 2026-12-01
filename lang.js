@@ -668,6 +668,7 @@ const EN=/*EN-START*/{
 "Maksa internetipangas. Järgmise pangaväljavõtte üleslaadimisel märgib programm arve ise tasutuks.":"Pay in the internet bank. When you upload the next bank statement, the program marks the invoice paid by itself.",
 "Makse EMTA ettemaksukontole":"Payment to the EMTA prepayment account",
 "Makseaeg · päeva":"Payment term · days",
+"Tähtaeg arvel: {0}":"Due date on the invoice: {0}",
 "Maksetähtaeg":"Due date",
 "Maksetähtaeg on möödas. Viisakas meeldetuletus aitab tavaliselt. Enne saatmist lae üles värske pangaväljavõte, et keegi poleks vahepeal maksnud.":"The due date has passed. A polite reminder usually helps. Before sending, upload a fresh bank statement so that nobody has paid in the meantime.",
 "Maksid {0} palka, tasu või dividende. Nende maksud ({1}) tuleb deklareerida ja tasuda järgmise kuu 10. kuupäevaks.":"You paid {0} in salary, fees or dividends. Their taxes ({1}) must be declared and paid by the 10th of the next month.",
